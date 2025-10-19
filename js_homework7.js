@@ -21,7 +21,7 @@ var arr = [
     },
 ]
 
-/*До @ дозволяєм тількм латинські літери, цифри, крапку, тире і нижнє підкреслення від 1 до 60 символів
+/*До @ дозволяєм тількм латинські літери, цифри, крапку, тире, від 1 до 60 символів
 1 символ не може бути . или -
 Не дозволяється .. або --
 Останній перед @ не може бути . или -
@@ -35,3 +35,10 @@ for(let key of arr){
     count++
     if(reg.test(key.email)) console.log(`Email клієнта номер ${count} з масиву відповідає умовам валідації з завдання`)
 }
+
+
+
+//homework 10.2
+let reg2 = /^[^Aa]{6,}$/
+
+console.log("Wonderful - ",reg2.test("Wonderful"),"\nJoyful - ",reg2.test("Joyful"),"\nHappiness - ",reg2.test("Happiness"),"\nTime - ",reg2.test("Time"),"\nTask - ",reg2.test("Task"),"\nApple - ",reg2.test("Apple"))
