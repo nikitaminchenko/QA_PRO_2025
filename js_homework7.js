@@ -42,3 +42,14 @@ for(let key of arr){
 let reg2 = /^[^Aa]{6,}$/
 
 console.log("Wonderful - ",reg2.test("Wonderful"),"\nJoyful - ",reg2.test("Joyful"),"\nHappiness - ",reg2.test("Happiness"),"\nTime - ",reg2.test("Time"),"\nTask - ",reg2.test("Task"),"\nApple - ",reg2.test("Apple"))
+
+/*Результат виводу
+Email клієнта номер 1 з масиву відповідає умовам валідації з завдання
+Email клієнта номер 4 з масиву відповідає умовам валідації з завдання
+Wonderful -  true 
+Joyful -  true 
+Happiness -  false 
+Time -  false 
+Task -  false 
+Apple -  false
+*/
